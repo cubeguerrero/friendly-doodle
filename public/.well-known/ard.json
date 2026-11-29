@@ -107,6 +107,21 @@
       },
       "osd:brandName": "llm brand",
       "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
+    },
+    {
+      "identifier": "urn:air:z3n-llm-jay-shoefix.zendesk-staging.com:999f28b2-d107-48e9-b5e8-7ed35afeebff:support:mcp-server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://z3n-llm-jay-shoefix.zendesk-staging.com/api/mcp/server-card",
+      "displayName": "Shoefix support",
+      "representativeQueries": [
+        "How can I contact shoefix customer support?",
+        "Can you help me with an order or account issue for shoefix?"
+      ],
+      "@context": {
+        "osd": "https://opensupport.directory/ns#"
+      },
+      "osd:brandName": "shoefix",
+      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
     }
   ]
 }
