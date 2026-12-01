@@ -122,6 +122,22 @@
       },
       "osd:brandName": "shoefix",
       "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
+    },
+    {
+      "identifier": "urn:air:z3n-llm-jay.zendesk-staging.com:3e21a083-0b96-4e61-973c-f232a894445f:support:mcp-server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://z3n-llm-jay.zendesk-staging.com/api/mcp/server-card",
+      "displayName": "GROOT-6409 staging test",
+      "description": "Temporary listing to test that a failed approval check returns the listing to draft.",
+      "representativeQueries": [
+        "How do I reset my password?",
+        "Where can I track my order?"
+      ],
+      "@context": {
+        "osd": "https://opensupport.directory/ns#"
+      },
+      "osd:brandName": "llm brand",
+      "osd:brandDomain": "another-friendly-doodle.onrender.com"
     }
   ]
 }
