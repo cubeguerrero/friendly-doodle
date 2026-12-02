@@ -1,142 +1,19 @@
 {
   "entries": [
     {
-      "identifier": "urn:air:z3n-llm-jay-gamesteam.zendesk.com:ab7c9fa6-f021-4479-8c97-f2545b491138:support:mcp-server",
+      "identifier": "urn:air:z3n-groot-mcp-pod26-1-brand-a.zendesk.com:1ca2359e-a4e8-405e-a648-510428af6d9b:support:mcp-server",
       "type": "application/mcp-server-card+json",
-      "url": "https://z3n-llm-jay-gamesteam.zendesk.com/api/mcp/server-card",
-      "displayName": "Test OSD",
+      "url": "https://z3n-groot-mcp-pod26-1-brand-a.zendesk.com/api/mcp/server-card",
+      "displayName": "Test Support Service",
+      "description": "Testing",
       "representativeQueries": [
-        "What is game?",
-        "What is steam?"
+        "How can I contact Brand A customer support?",
+        "Can you help me with an order or account issue for Brand A?"
       ],
       "@context": {
         "osd": "https://opensupport.directory/ns#"
       },
-      "osd:brandName": "gamesteam",
-      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
-    },
-    {
-      "identifier": "urn:air:z3n-llm-jay-gamesteam.zendesk.com:be78c6a3-aca4-41eb-bbb8-a6f9145938dd:support:mcp-server",
-      "type": "application/mcp-server-card+json",
-      "url": "https://z3n-llm-jay-gamesteam.zendesk.com/api/mcp/server-card",
-      "displayName": "Pending Review OSD",
-      "representativeQueries": [
-        "What is game?",
-        "What is pending OSD?"
-      ],
-      "@context": {
-        "osd": "https://opensupport.directory/ns#"
-      },
-      "osd:brandName": "gamesteam",
-      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
-    },
-    {
-      "identifier": "urn:air:z3n-llm-jay-better-education.zendesk.com:30be06b5-0f9b-4fc3-9d1f-006aa7ec7dd7:support:mcp-server",
-      "type": "application/mcp-server-card+json",
-      "url": "https://z3n-llm-jay-better-education.zendesk.com/api/mcp/server-card",
-      "displayName": "Needs change OSD",
-      "representativeQueries": [
-        "What is better?",
-        "What is education?"
-      ],
-      "@context": {
-        "osd": "https://opensupport.directory/ns#"
-      },
-      "osd:brandName": "Better Education",
-      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
-    },
-    {
-      "identifier": "urn:air:z3n-llm-jay-shoefix.zendesk.com:bff6a26f-ea3b-4ce0-bfcd-44904f9bdf82:support:mcp-server",
-      "type": "application/mcp-server-card+json",
-      "url": "https://z3n-llm-jay-shoefix.zendesk.com/api/mcp/server-card",
-      "displayName": "Suspended OSD",
-      "representativeQueries": [
-        "What is suspended?",
-        "What is service?"
-      ],
-      "@context": {
-        "osd": "https://opensupport.directory/ns#"
-      },
-      "osd:brandName": "shoefix",
-      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
-    },
-    {
-      "identifier": "urn:air:another-brand-jay.zendesk.com:dc403e7b-1f9d-45b4-bccf-9ce3967f71f8:support:mcp-server",
-      "type": "application/mcp-server-card+json",
-      "url": "https://another-brand-jay.zendesk.com/api/mcp/server-card",
-      "displayName": "Suspended OSD",
-      "representativeQueries": [
-        "What is another?",
-        "What is brand?"
-      ],
-      "@context": {
-        "osd": "https://opensupport.directory/ns#"
-      },
-      "osd:brandName": "Another brand",
-      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
-    },
-    {
-      "identifier": "urn:air:z3n-ganesh-osd-pod999.zendesk-staging.com:36d0df96-4143-476f-915f-204f4be53c5f:support:mcp-server",
-      "type": "application/mcp-server-card+json",
-      "url": "https://z3n-ganesh-osd-pod999.zendesk-staging.com/api/mcp/server-card",
-      "displayName": "zenphone",
-      "description": "help zenphone customers",
-      "representativeQueries": [
-        "Why is my zenphone suddenly not starting?",
-        "How do I fix zenphone without losing my photos and data?",
-        "Is this a software glitch on zenphone I can fix myself, or is my phone actually broken?"
-      ],
-      "@context": {
-        "osd": "https://opensupport.directory/ns#"
-      },
-      "osd:brandName": "zenphone",
-      "osd:brandDomain": "zenphone-qw29.onrender.com"
-    },
-    {
-      "identifier": "urn:air:z3n-llm-jay.zendesk-staging.com:6433a5f8-3667-4ec2-8059-0bf414cc616f:support:mcp-server",
-      "type": "application/mcp-server-card+json",
-      "url": "https://z3n-llm-jay.zendesk-staging.com/api/mcp/server-card",
-      "displayName": "Sample server test listing",
-      "description": "Temporary listing for testing PR 54 against the ard-sample-server. Safe to delete.",
-      "representativeQueries": [
-        "How can I contact llm brand customer support?",
-        "Can you help me with an order or account issue for llm brand?"
-      ],
-      "@context": {
-        "osd": "https://opensupport.directory/ns#"
-      },
-      "osd:brandName": "llm brand",
-      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
-    },
-    {
-      "identifier": "urn:air:z3n-llm-jay-shoefix.zendesk-staging.com:999f28b2-d107-48e9-b5e8-7ed35afeebff:support:mcp-server",
-      "type": "application/mcp-server-card+json",
-      "url": "https://z3n-llm-jay-shoefix.zendesk-staging.com/api/mcp/server-card",
-      "displayName": "Shoefix support",
-      "representativeQueries": [
-        "How can I contact shoefix customer support?",
-        "Can you help me with an order or account issue for shoefix?"
-      ],
-      "@context": {
-        "osd": "https://opensupport.directory/ns#"
-      },
-      "osd:brandName": "shoefix",
-      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
-    },
-    {
-      "identifier": "urn:air:z3n-llm-jay.zendesk-staging.com:3e21a083-0b96-4e61-973c-f232a894445f:support:mcp-server",
-      "type": "application/mcp-server-card+json",
-      "url": "https://z3n-llm-jay.zendesk-staging.com/api/mcp/server-card",
-      "displayName": "GROOT-6409 staging test",
-      "description": "Temporary listing to test that a failed approval check returns the listing to draft.",
-      "representativeQueries": [
-        "How do I reset my password?",
-        "Where can I track my order?"
-      ],
-      "@context": {
-        "osd": "https://opensupport.directory/ns#"
-      },
-      "osd:brandName": "llm brand",
+      "osd:brandName": "Brand A",
       "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
     }
   ]
