@@ -15,6 +15,22 @@
       },
       "osd:brandName": "Brand A",
       "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
+    },
+    {
+      "identifier": "urn:air:z3n-cf-mcp-hostmapped-998.zendesk-staging.com:e8bf224b-2b63-4f9e-bdd7-407fac047174:support:mcp-server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://end-user-mcp-groot.sandbox1.zendesk-dev.com/api/mcp/server-card",
+      "displayName": "Test Hostmapped",
+      "description": "Hello",
+      "representativeQueries": [
+        "How can I contact End User MCP Hostmapped customer support?",
+        "Can you help me with an order or account issue for End User MCP Hostmapped?"
+      ],
+      "@context": {
+        "osd": "https://opensupport.directory/ns#"
+      },
+      "osd:brandName": "End User MCP Hostmapped",
+      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
     }
   ]
 }
