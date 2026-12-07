@@ -31,6 +31,22 @@
       },
       "osd:brandName": "End User MCP Hostmapped",
       "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
+    },
+    {
+      "identifier": "urn:air:z3n-mcp-yumyulack.zendesk-staging.com:b7de0e54-da8f-4690-b3c6-de748d0ad367:support:mcp-server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://z3n-mcp-yumyulack.zendesk-staging.com/api/mcp/server-card",
+      "displayName": "Test Non Hostmapped",
+      "description": "testing testing",
+      "representativeQueries": [
+        "How can I contact Yumyulack customer support?",
+        "Can you help me with an order or account issue for Yumyulack?"
+      ],
+      "@context": {
+        "osd": "https://opensupport.directory/ns#"
+      },
+      "osd:brandName": "Yumyulack",
+      "osd:brandDomain": "friendly-doodle-tndx.onrender.com"
     }
   ]
 }
